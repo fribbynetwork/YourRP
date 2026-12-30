@@ -84,7 +84,7 @@ const commands = {
 // Per provare l'avviso di una versione nuova: __latest = '9.0.0' nella console
 Object.assign(commands, {
   app_info: () => ({ version: '1.1.0', os: 'windows' }),
-  update_check: async () => { await wait(300); const latest = window.__latest || '1.1.0'; return { current: '1.1.0', latest, newer: latest !== '1.1.0' }; },
+  update_check: async () => { await wait(300); const latest = window.__latest || '1.1.0'; return { current: '1.1.0', latest, newer: latest !== '1.1.0', flatpak: !!window.__flatpak }; },
   open_site: ({ key, lang }) => { console.log('open_site', key, lang); },
 });
 

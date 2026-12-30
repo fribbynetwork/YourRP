@@ -55,12 +55,35 @@ anche **Controlla ora**. A parte questo, il programma si collega solo ai server 
 immagini risponde con un link invece che con l'immagine, la scarica da quel link. La chiave di accesso va solo al server
 impostato.
 
+## Linux: AppImage, .deb o Flatpak
+
+Il Flatpak funziona su tutte le distribuzioni con `flatpak` (su Linux Mint c'è già) e si può installare in due modi.
+In tutti e due i casi il runtime GNOME arriva da Flathub la prima volta.
+
+- **Dall'archivio di daticloud.it**, firmato: le versioni nuove arrivano con gli aggiornamenti degli altri programmi o
+  con `flatpak update`.
+
+  ```bash
+  flatpak install https://flatpak.daticloud.it/yourrp.flatpakref
+  ```
+
+- **Dal file `.flatpak`** della pagina delle release: si apre con il gestore dei programmi oppure con il comando qui
+  sotto. Non si aggiorna da solo: per una versione nuova si scarica e si apre il file nuovo.
+
+  ```bash
+  flatpak install ./YourRP_1.1.0_x86_64.flatpak
+  ```
+
+Il pacchetto non ha permessi sui tuoi file: vede solo quelli che scegli nelle finestre «Salva» e «Apri». Usa la rete per
+il server del modello e per il controllo degli aggiornamenti.
+
 ## Dove stanno i dati
 
 Su Windows il programma è sempre portatile: `yourrp.dat`, `finestra.json` ed `EBWebView\` (il motore web) stanno accanto
 all'eseguibile. Su Linux e macOS vanno in `~/.local/share/yourrp` e `~/Library/Application Support/YourRP`; con un file
 vuoto chiamato `portable` accanto al programma restano lì accanto anche su questi sistemi (per un AppImage:
-accanto al file `.AppImage`).
+accanto al file `.AppImage`). Con il Flatpak stanno in `~/.var/app/net.fribbynetwork.yourrp/data/yourrp`: per passare
+dall'AppImage o dal .deb al Flatpak, a programma chiuso, copia lì il tuo `yourrp.dat`.
 
 `finestra.json` ricorda la finestra: misure, posizione e se era massimizzata. Sono solo numeri, in chiaro perché servono
 prima della password.

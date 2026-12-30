@@ -399,6 +399,7 @@ export default {
     'updSection': 'Mises à jour',
     'updTitle': 'Nouvelle version disponible',
     'updText': 'La version {v} de YourRP est disponible : vous avez la {mine}.\n\nTéléchargez-la depuis daticloud.it et mettez-la à la place de l’ancienne, dans le même dossier : histoires et paramètres sont conservés.',
+    'updTextFlatpak': 'La version {v} de YourRP est disponible : vous avez la {mine}.\n\nSi vous l’avez installé depuis le dépôt Flatpak de daticloud.it, il se met à jour avec les autres programmes par le gestionnaire de mises à jour ou avec « flatpak update ». Si vous l’avez installé depuis un fichier .flatpak, téléchargez le nouveau et ouvrez-le. Histoires et paramètres sont conservés.',
     'updDownload': 'Télécharger',
     'updLater': 'Plus tard',
     'updSkip': 'Ignorer cette version',

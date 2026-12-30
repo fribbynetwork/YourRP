@@ -150,7 +150,9 @@ async fn vault_backup(app: AppHandle, state: State<'_, AppState>, file_name: Str
             return Ok(None);
         };
         let dest = dest.into_path().map_err(|e| e.to_string())?;
-        std::fs::copy(&path, &dest).map_err(|e| e.to_string())?;
+        // Si legge e si riscrive: copiare anche i permessi può non riuscire sui file scelti da un Flatpak
+        let bytes = std::fs::read(&path).map_err(|e| e.to_string())?;
+        std::fs::write(&dest, bytes).map_err(|e| e.to_string())?;
         Ok(Some(dest.to_string_lossy().into_owned()))
     })
     .await
@@ -254,6 +256,7 @@ fn update_check(app: AppHandle) -> Result<Value, String> {
         "current": current,
         "newer": aggiorna::piu_nuova(&latest, &current),
         "latest": latest,
+        "flatpak": in_flatpak(),
     }))
 }
 
@@ -288,6 +291,11 @@ fn cartella_eseguibile() -> PathBuf {
 /// al programma c'è un file vuoto chiamato «portable»; altrimenti i dati vanno nelle cartelle standard.
 fn modo_portatile() -> bool {
     cfg!(windows) || cartella_eseguibile().join("portable").exists()
+}
+
+/// Vero dentro un pacchetto Flatpak (il file c'è solo lì): gli aggiornamenti si installano in un altro modo
+fn in_flatpak() -> bool {
+    cfg!(target_os = "linux") && std::path::Path::new("/.flatpak-info").exists()
 }
 
 fn cartella_dati() -> PathBuf {

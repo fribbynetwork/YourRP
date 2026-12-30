@@ -56,12 +56,35 @@ also **Check now**. Apart from this, the program connects only to the servers yo
 server answers with a link instead of the picture, it is downloaded from that link. The access key goes only to the
 server you set.
 
+## Linux: AppImage, .deb or Flatpak
+
+The Flatpak works on every distribution that has `flatpak` (Linux Mint already does) and can be installed in two ways.
+In both cases the GNOME runtime comes from Flathub the first time.
+
+- **From the daticloud.it repository**, signed: new versions arrive with the updates of your other programs or with
+  `flatpak update`.
+
+  ```bash
+  flatpak install https://flatpak.daticloud.it/yourrp.flatpakref
+  ```
+
+- **From the `.flatpak` file** on the releases page: open it with your software manager or with the command below. It
+  does not update by itself: for a new version, download and open the new file.
+
+  ```bash
+  flatpak install ./YourRP_1.1.0_x86_64.flatpak
+  ```
+
+The package has no permission on your files: it sees only the ones you choose in the “Save” and “Open” windows. It uses
+the network for the model server and for the update check.
+
 ## Where the data is
 
 On Windows the program is always portable: `yourrp.dat`, `finestra.json` and `EBWebView\` (the web engine) are next to
 the executable. On Linux and macOS they go to `~/.local/share/yourrp` and `~/Library/Application Support/YourRP`; with
 an empty file named `portable` next to the program they stay next to it there too (for an AppImage: next to
-the `.AppImage` file).
+the `.AppImage` file). With the Flatpak it is in `~/.var/app/net.fribbynetwork.yourrp/data/yourrp`: to move from the
+AppImage or the .deb to the Flatpak, close the program and copy your `yourrp.dat` there.
 
 `finestra.json` remembers the window: size, position and whether it was maximized. It is only numbers, not encrypted
 because it is needed before the password.

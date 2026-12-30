@@ -32,7 +32,7 @@ export async function checkUpdates(say = null) {
   save();
   say?.(r.newer ? t('updAvailable', { v: r.latest }) : t('updLatest', { v: r.current }));
   if (!r.newer || (!say && u.skipped === r.latest)) return;
-  const choice = await ask(t('updTitle'), t('updText', { v: r.latest, mine: r.current }), [
+  const choice = await ask(t('updTitle'), t(r.flatpak ? 'updTextFlatpak' : 'updText', { v: r.latest, mine: r.current }), [
     { label: t('updSkip'), value: 'skip' },
     { label: t('updLater'), value: null },
     { label: t('updDownload'), value: 'get', cls: 'primary' },

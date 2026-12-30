@@ -399,6 +399,7 @@ export default {
     'updSection': 'Updates',
     'updTitle': 'Nieuwe versie beschikbaar',
     'updText': 'YourRP {v} is beschikbaar: jij hebt {mine}.\n\nDownload de nieuwe versie van daticloud.it en zet die in de plaats van de oude, in dezelfde map: verhalen en instellingen blijven behouden.',
+    'updTextFlatpak': 'YourRP {v} is beschikbaar: jij hebt {mine}.\n\nAls je het hebt geïnstalleerd vanuit de Flatpak-repository van daticloud.it, wordt het samen met de andere programma’s bijgewerkt via updatebeheer of met ‘flatpak update’. Als je het hebt geïnstalleerd vanuit een .flatpak-bestand, download dan het nieuwe en open het. Verhalen en instellingen blijven behouden.',
     'updDownload': 'Downloaden',
     'updLater': 'Later',
     'updSkip': 'Deze versie overslaan',

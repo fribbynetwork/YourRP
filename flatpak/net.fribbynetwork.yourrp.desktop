@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+Name=YourRP
+Comment=Role-playing stories with your own LLM
+Comment[it]=Giochi di ruolo con il proprio modello di IA
+Comment[es]=Juegos de rol con tu propio modelo de IA
+Comment[fr]=Jeux de rôle avec votre propre modèle d’IA
+Comment[de]=Rollenspiele mit deinem eigenen KI-Modell
+Comment[nl]=Rollenspellen met je eigen AI-model
+Exec=YourRP
+Icon=net.fribbynetwork.yourrp
+Terminal=false
+Categories=Game;RolePlaying;
+Keywords=roleplay;story;character;llm;ai;chat;
+Keywords[it]=gioco di ruolo;storia;personaggio;llm;ia;chat;
+Keywords[es]=rol;historia;personaje;llm;ia;chat;
+Keywords[fr]=jeu de rôle;histoire;personnage;llm;ia;chat;
+Keywords[de]=Rollenspiel;Geschichte;Charakter;LLM;KI;Chat;
+Keywords[nl]=rollenspel;verhaal;personage;llm;ai;chat;
+StartupWMClass=YourRP

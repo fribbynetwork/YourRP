@@ -399,6 +399,7 @@ export default {
     'updSection': 'Updates',
     'updTitle': 'Neue Version verfügbar',
     'updText': 'YourRP {v} ist verfügbar: Du hast Version {mine}.\n\nLade das Programm von daticloud.it herunter und ersetze damit das alte im selben Ordner: Geschichten und Einstellungen bleiben erhalten.',
+    'updTextFlatpak': 'YourRP {v} ist verfügbar: Du hast Version {mine}.\n\nWenn du es aus dem Flatpak-Repository von daticloud.it installiert hast, wird es zusammen mit den anderen Programmen von der Aktualisierungsverwaltung oder mit „flatpak update“ aktualisiert. Wenn du es aus einer .flatpak-Datei installiert hast, lade die neue herunter und öffne sie. Geschichten und Einstellungen bleiben erhalten.',
     'updDownload': 'Herunterladen',
     'updLater': 'Später',
     'updSkip': 'Diese Version überspringen',

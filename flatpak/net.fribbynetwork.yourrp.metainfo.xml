@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+<!-- La scheda che si vede nei gestori dei programmi. A ogni versione nuova va aggiunta la sua riga in «releases»
+     (la build si ferma se manca). -->
+<component type="desktop-application">
+  <id>net.fribbynetwork.yourrp</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>YourRP</name>
+  <summary>Role-playing stories with your own LLM</summary>
+  <summary xml:lang="it">Giochi di ruolo con il proprio modello di IA</summary>
+  <summary xml:lang="es">Juegos de rol con tu propio modelo de IA</summary>
+  <summary xml:lang="fr">Jeux de rôle avec votre propre modèle d’IA</summary>
+  <summary xml:lang="de">Rollenspiele mit deinem eigenen KI-Modell</summary>
+  <summary xml:lang="nl">Rollenspellen met je eigen AI-model</summary>
+  <developer id="net.fribbynetwork">
+    <name>fribbynetwork</name>
+  </developer>
+  <description>
+    <p>You play one character and the model plays the others. It works with any OpenAI-compatible server, such as LocalAI, llama.cpp, Ollama or LM Studio, on your computer or at home. The model is not included.</p>
+    <p xml:lang="it">Tu interpreti un personaggio e il modello interpreta gli altri. Funziona con qualunque server compatibile OpenAI, come LocalAI, llama.cpp, Ollama o LM Studio, sul tuo computer o in casa. Il modello non è incluso.</p>
+    <p xml:lang="es">Tú interpretas a un personaje y el modelo a los demás. Funciona con cualquier servidor compatible con OpenAI, como LocalAI, llama.cpp, Ollama o LM Studio, en tu ordenador o en casa. El modelo no está incluido.</p>
+    <p xml:lang="fr">Vous incarnez un personnage et le modèle incarne les autres. Il fonctionne avec tout serveur compatible OpenAI, comme LocalAI, llama.cpp, Ollama ou LM Studio, sur votre ordinateur ou chez vous. Le modèle n’est pas inclus.</p>
+    <p xml:lang="de">Du spielst einen Charakter und das Modell spielt die anderen. Es funktioniert mit jedem OpenAI-kompatiblen Server wie LocalAI, llama.cpp, Ollama oder LM Studio, auf deinem Computer oder zu Hause. Das Modell ist nicht enthalten.</p>
+    <p xml:lang="nl">Jij speelt één personage en het model speelt de andere. Het werkt met elke server die compatibel is met OpenAI, zoals LocalAI, llama.cpp, Ollama of LM Studio, op je computer of thuis. Het model is niet inbegrepen.</p>
+    <ul>
+      <li>Worlds, characters and players to create and reuse in more stories</li>
+      <li xml:lang="it">Mondi, personaggi e giocatori da creare e riusare in più storie</li>
+      <li xml:lang="es">Mundos, personajes y jugadores que puedes crear y reutilizar en varias historias</li>
+      <li xml:lang="fr">Mondes, personnages et joueurs à créer et à réutiliser dans plusieurs histoires</li>
+      <li xml:lang="de">Welten, Charaktere und Spieler, die du erstellen und in mehreren Geschichten verwenden kannst</li>
+      <li xml:lang="nl">Werelden, personages en spelers die je kunt maken en in meerdere verhalen kunt gebruiken</li>
+      <li>One-to-one or group conversations, with an optional narrator</li>
+      <li xml:lang="it">Conversazioni a due o di gruppo, con un narratore facoltativo</li>
+      <li xml:lang="es">Conversaciones de dos o en grupo, con un narrador opcional</li>
+      <li xml:lang="fr">Conversations à deux ou en groupe, avec un narrateur facultatif</li>
+      <li xml:lang="de">Unterhaltungen zu zweit oder in der Gruppe, mit optionalem Erzähler</li>
+      <li xml:lang="nl">Gesprekken met z’n tweeën of in een groep, met een optionele verteller</li>
+      <li>Automatic summary of long stories, to read and correct</li>
+      <li xml:lang="it">Riassunto automatico delle storie lunghe, da leggere e correggere</li>
+      <li xml:lang="es">Resumen automático de las historias largas, que puedes leer y corregir</li>
+      <li xml:lang="fr">Résumé automatique des longues histoires, à lire et à corriger</li>
+      <li xml:lang="de">Automatische Zusammenfassung langer Geschichten, die du lesen und korrigieren kannst</li>
+      <li xml:lang="nl">Automatische samenvatting van lange verhalen, die je kunt lezen en verbeteren</li>
+      <li>Everything in a single encrypted file, with an optional password</li>
+      <li xml:lang="it">Tutto in un solo file cifrato, con password facoltativa</li>
+      <li xml:lang="es">Todo en un solo archivo cifrado, con contraseña opcional</li>
+      <li xml:lang="fr">Tout dans un seul fichier chiffré, avec mot de passe facultatif</li>
+      <li xml:lang="de">Alles in einer einzigen verschlüsselten Datei, mit optionalem Passwort</li>
+      <li xml:lang="nl">Alles in één versleuteld bestand, met een optioneel wachtwoord</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">net.fribbynetwork.yourrp.desktop</launchable>
+  <url type="homepage">https://www.daticloud.it/yourrp/</url>
+  <url type="bugtracker">https://github.com/fribbynetwork/YourRP/issues</url>
+  <url type="vcs-browser">https://github.com/fribbynetwork/YourRP</url>
+  <branding>
+    <color type="primary" scheme_preference="light">#fde9b8</color>
+    <color type="primary" scheme_preference="dark">#5a3d06</color>
+  </branding>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.1.0" date="2026-12-30"/>
+  </releases>
+</component>
